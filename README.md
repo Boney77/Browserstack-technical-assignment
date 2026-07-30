@@ -132,5 +132,5 @@ to view live sessions, logs, and recordings.
 
 ## 👤 Author
 
-**Jostan Mathias**  
+**Boney Mechery**  
 BrowserStack Customer Engineering Candidate
