@@ -1,0 +1,35 @@
+userName: ${BROWSERSTACK_USERNAME}
+accessKey: ${BROWSERSTACK_ACCESS_KEY}
+
+platforms:
+  - os: Windows
+    browserName: Chrome
+    browserVersion: latest
+
+  - os: Windows
+    browserName: Firefox
+    browserVersion: latest
+
+  - os: Windows
+    browserName: Edge
+    browserVersion: latest
+
+  - deviceName: iPhone 14
+    osVersion: 16
+    browserName: safari
+
+  - deviceName: Samsung Galaxy S23
+    osVersion: 13
+    browserName: chrome
+
+parallelsPerPlatform: 1
+browserstackLocal: false
+
+buildName: elpais-scraper
+buildIdentifier: ${DATE_TIME}
+projectName: BrowserStack Assignment
+
+testObservability: false
+networkLogs: true
+consoleLogs: info
+framework: pytest

@@ -1,0 +1,10 @@
+selenium
+beautifulsoup4
+requests
+deep-translator
+python-dotenv
+
+
+browserstack-sdk
+pytest
+pytest-selenium
